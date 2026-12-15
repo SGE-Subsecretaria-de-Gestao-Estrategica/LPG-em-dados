@@ -1,0 +1,2 @@
+function e(e,t){let n=e=>e==null?``:typeof e==`number`?Number.isInteger(e)?String(e):String(Math.round(e*100)/100).replace(`.`,`,`):/[;"\n]/.test(e)?`"${e.replace(/"/g,`""`)}"`:e;return`﻿`+[e,...t].map(e=>e.map(n).join(`;`)).join(`\r
+`)}function t(t,n,r){let i=new Blob([e(n,r)],{type:`text/csv;charset=utf-8`}),a=document.createElement(`a`);a.href=URL.createObjectURL(i),a.download=t,a.click(),setTimeout(()=>URL.revokeObjectURL(a.href),1e3)}export{t};
