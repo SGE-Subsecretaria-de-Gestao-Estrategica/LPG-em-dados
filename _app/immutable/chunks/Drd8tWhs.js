@@ -1,0 +1,1 @@
+import{ft as e}from"./CFg4TsIk.js";e();
